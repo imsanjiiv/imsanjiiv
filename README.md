@@ -100,43 +100,6 @@ I'm an **IT Engineer & System Administrator** based in Noida, India, passionate 
 
 ---
 
-## 🚀 Featured Projects
-
-### 🛡️ LaptopScreenGuard
-
-Smart webcam-based screen privacy software for Windows. Automatically hides your screen when your selected privacy trigger is detected.
-
-**Python · Computer Vision · OpenCV · Windows Automation**
-
-[![Live Website](https://img.shields.io/badge/Live_Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://laptopscreenguard.vercel.app/)
-[![Repository](https://img.shields.io/badge/View_Source-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsanjiiv/LaptopScreenGuard)
-
-### 🖥️ IT Support Toolkit
-
-Practical tools and scripts for everyday IT administration, system maintenance and troubleshooting.
-
-[![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsanjiiv/it-support-toolkit)
-
-### 📄 JobResume
-
-A web-based résumé-building project designed to help job seekers create professional résumés.
-
-[![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsanjiiv/jobresume)
-
-### 📑 ToolForPDF
-
-A collection of useful PDF tools for everyday document management.
-
-[![Repository](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/imsanjiiv/toolforpdf)
-
-### 🌐 Personal Portfolio
-
-Explore my professional experience, technical skills, projects and IT services.
-
-[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://imsanjiiv.github.io/)
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
