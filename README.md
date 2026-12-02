@@ -104,11 +104,11 @@ I'm an **IT Engineer & System Administrator** based in Noida, India, passionate 
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=imsanjiiv&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img src="profile/stats.svg" alt="GitHub repository statistics" width="95%" />
 
-<img width="48%" src="https://nirzak-streak-stats.vercel.app/?user=imsanjiiv&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="profile/streak.svg" alt="GitHub contribution streak" width="95%" />
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imsanjiiv&theme=tokyonight&hide_border=true&layout=compact" alt="Top programming languages" />
+<img src="profile/languages.svg" alt="Public repository programming languages" width="95%" />
 
 </div>
 
@@ -118,17 +118,19 @@ I'm an **IT Engineer & System Administrator** based in Noida, India, passionate 
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=imsanjiiv&theme=tokyo-night&hide_border=true&area=true)](https://github.com/imsanjiiv)
+<img src="profile/activity.svg" alt="GitHub contribution calendar" width="95%" />
 
 </div>
 
+[View live GitHub contributions](https://github.com/imsanjiiv)
+
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 GitHub Milestones
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=imsanjiiv&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub trophies" />
+<img src="profile/milestones.svg" alt="Repository, star and fork milestones" width="95%" />
 
 </div>
 
@@ -136,15 +138,17 @@ I'm an **IT Engineer & System Administrator** based in Noida, India, passionate 
 
 ## 🐍 Contribution Snake
 
-<!-- Enable this section after generating the SVGs using GitHub Actions.
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imsanjiiv/imsanjiiv/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imsanjiiv/imsanjiiv/output/github-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/imsanjiiv/imsanjiiv/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile/github-snake.svg" />
+  <img alt="My GitHub contribution snake" src="profile/github-snake.svg" width="95%" />
 </picture>
 
--->
+</div>
+
+*Profile graphics refresh daily via GitHub Actions. Metrics are based on public repositories and contributions visible to the workflow.*
 
 ---
 
